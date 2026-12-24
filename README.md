@@ -20,17 +20,6 @@
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-### 見どころ　Highlights
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><h2>AWS</h2>Certified Cloud Practitioner</td>
-    <td align="center" width="25%"><h2>1</h2>Patent application (pending)</td>
-    <td align="center" width="25%"><h2>9,994</h2>Sales records analyzed with Spark</td>
-    <td align="center" width="25%"><h2>24 h</h2>HackerRank hackathon build</td>
-  </tr>
-</table>
-
 ### 自己紹介　About me
 
 I am a **B.Tech Artificial Intelligence & Data Science** undergraduate (Class of 2027) at K. Ramakrishnan College of Engineering, focused on **full-stack web applications, backend APIs, cloud infrastructure, and automated QA**.
@@ -53,19 +42,6 @@ I am a **B.Tech Artificial Intelligence & Data Science** undergraduate (Class of
 | [**Diabetic Retinopathy Digital Twin**](https://github.com/Yashraja-cyber/dr-digital-twin) | `Python` | Clinical progression simulator modeling **5 disease states across 1,000 runs**, backed by automated smoke checks. |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
-
-### 流れ　How my Big Data pipeline works
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0E1B36','primaryTextColor':'#F3EBDD','primaryBorderColor':'#D3381C','lineColor':'#D3381C'}}}%%
-flowchart LR
-    A[Sales CSV] --> B[Hadoop HDFS]
-    B --> C[Apache Spark]
-    C --> D[Spark SQL: 5 queries]
-    C --> E[MLlib: profit prediction]
-    D --> F[Report and charts]
-    E --> F
-```
 
 ### 道具　Tech stack
 
