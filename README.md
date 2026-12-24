@@ -1,0 +1,106 @@
+<p align="center"><img src="assets/header.svg" width="100%" alt="Yaswanth Rajamanickam, full-stack and backend developer" /></p>
+
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+JP&weight=600&size=19&duration=3200&pause=1000&color=D3381C&center=true&vCenter=true&width=720&lines=%E3%82%88%E3%81%86%E3%81%93%E3%81%9D%EF%BC%81+Welcome;Building+reliable+full-stack+%26+backend+systems;Python+%7C+React+%7C+SQL+%7C+AWS+%7C+Linux;%E6%94%B9%E5%96%84+%E2%80%94+a+little+better+every+day" alt="Welcome. Building reliable full-stack and backend systems" /></p>
+
+<!-- SOCIAL & CONTACT BADGES -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/yaswanth-raja">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:yaswanthrajamaniekam@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/Yashraja-cyber?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  </a>
+  <img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner" />
+</p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+### 自己紹介　About me
+
+I am a **B.Tech Artificial Intelligence & Data Science** undergraduate (Class of 2027) at K. Ramakrishnan College of Engineering, focused on **full-stack web applications, backend APIs, cloud infrastructure, and automated QA**.
+
+- **How I build:** I care about edge cases, data integrity, and owning my code end to end—from bearer-token authentication and SQL validation checks to distributed Spark pipelines on Linux.
+- **Currently exploring:** Production AWS deployments, DevOps/CI-CD workflows, and systems-level problem solving.
+- **Innovation & Patents:** Filed **Patent Application No. 202641136885 (Pending)** for a state-based VoIP RTP FIFO packet-buffering protocol to prevent voice loss during call interruptions.
+- **Community:** Vice Leader & College Club Coordinator for our department technical committee—organizing campus hackathons/workshops and mentoring peers on debugging and Git workflows.
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+### 作品　Projects
+
+| Project | Stack | Highlights & Impact |
+| :--- | :--- | :--- |
+| [**Blockchain-Based E-Voting Application**](https://github.com/Yashraja-cyber/Blockchain-Based-E-Voting-Application) | `React` `JavaScript` `Axios` `REST APIs` | Full-stack e-voting prototype with bearer-token admin access control and automated scenario tests across API request flows. |
+| [**CityQuery QA**](https://github.com/Yashraja-cyber/CityQuery-QA) | `Python` `SQL` `SQLite` `Streamlit` | Data-quality web app & Linux CLI utility running **6 SQL integrity checks** with CSV audit exports and CI-friendly exit codes. |
+| [**Big-Data Sales Analytics & Profit Prediction**](https://github.com/Yashraja-cyber/Big-Data-Sales-Analytics-Profit-Prediction) | `PySpark` `Spark SQL` `Hadoop HDFS` `MLlib` | Analyzed **$2.3M in sales (9,994 records, 4 regions)** and built a linear regression baseline tested on 1,920 records. |
+| [**CashGuard — Buy or Wait?**](https://github.com/Yashraja-cyber/Cash-Guard) | `Python` | 90-day cash-flow forecasting engine built in a 24-hour HackerRank hackathon across **250 purchase requests (80% decision alignment)**. |
+| [**Diabetic Retinopathy Digital Twin**](https://github.com/Yashraja-cyber/dr-digital-twin) | `Python` | Clinical progression simulator modeling **5 disease states across 1,000 runs**, backed by automated smoke checks. |
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+### 道具　Tech stack
+
+**Languages**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+</p>
+
+**Frameworks & Data**
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+</p>
+
+**Cloud, Infrastructure & Databases**
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ubuntu_Linux-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hadoop_HDFS-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+</p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+### 歩み　Certifications and milestones
+
+- **AWS Certified Cloud Practitioner** — Amazon Web Services *(Sep 2025)*
+- **Claude 101** — Anthropic *(Aug 2025)*
+- **MongoDB for Students** — MongoDB *(Mar 2024)*
+- **Patent Application (No. 202641136885, Pending)** — State-based VoIP RTP FIFO packet buffering protocol *(Nov 2026)*
+- **MSME Hackathon 6.0 (Round 3)** — Autonomous Dew-Snapper mechanical agritech system *(2026)*
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+### 活動　GitHub activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Yashraja-cyber&show_icons=true&bg_color=0E1B36&title_color=F4B6C2&text_color=F3EBDD&icon_color=D3381C&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashraja-cyber&layout=compact&bg_color=0E1B36&title_color=F4B6C2&text_color=F3EBDD&icon_color=D3381C&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center"><img src="https://streak-stats.demolab.com?user=Yashraja-cyber&hide_border=true&background=0E1B36&ring=D3381C&fire=D3381C&currStreakNum=F3EBDD&sideNums=F3EBDD&currStreakLabel=F4B6C2&sideLabels=F4B6C2&dates=C9A24B" alt="GitHub streak" /></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yashraja-cyber/Yashraja-cyber/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Yashraja-cyber/Yashraja-cyber/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
+  </picture>
+</p>
+
+<p align="center">ありがとうございます　Thanks for visiting 🌸</p>
