@@ -13,7 +13,9 @@
   <a href="https://github.com/Yashraja-cyber?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
-  <img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner" />
+  <a href="https://www.credly.com/users/yaswanth-raja007">
+    <img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner" />
+  </a>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
@@ -79,6 +81,10 @@ I am a **B.Tech Artificial Intelligence & Data Science** undergraduate (Class of
 
 ### 歩み　Certifications and milestones
 
+<p align="center">
+  <a href="https://www.credly.com/users/yaswanth-raja007"><img src="https://img.shields.io/badge/View_all_my_certificates-Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="View all my certificates on Credly" /></a>
+</p>
+
 - **AWS Certified Cloud Practitioner** — Amazon Web Services *(Sep 2025)*
 - **Claude 101** — Anthropic *(Aug 2025)*
 - **MongoDB for Students** — MongoDB *(Mar 2024)*
@@ -90,11 +96,11 @@ I am a **B.Tech Artificial Intelligence & Data Science** undergraduate (Class of
 ### 活動　GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Yashraja-cyber&show_icons=true&bg_color=0E1B36&title_color=F4B6C2&text_color=F3EBDD&icon_color=D3381C&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashraja-cyber&layout=compact&bg_color=0E1B36&title_color=F4B6C2&text_color=F3EBDD&icon_color=D3381C&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://raw.githubusercontent.com/Yashraja-cyber/Yashraja-cyber/output/stats.svg" alt="GitHub stats" />
+  <img height="165" src="https://raw.githubusercontent.com/Yashraja-cyber/Yashraja-cyber/output/top-langs.svg" alt="Top languages" />
 </p>
 
-<p align="center"><img src="https://streak-stats.demolab.com?user=Yashraja-cyber&hide_border=true&background=0E1B36&ring=D3381C&fire=D3381C&currStreakNum=F3EBDD&sideNums=F3EBDD&currStreakLabel=F4B6C2&sideLabels=F4B6C2&dates=C9A24B" alt="GitHub streak" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Yashraja-cyber/Yashraja-cyber/output/streak.svg" alt="GitHub streak" /></p>
 
 <p align="center">
   <picture>
