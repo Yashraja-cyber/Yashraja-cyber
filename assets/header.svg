@@ -3,6 +3,9 @@
 <clipPath id="c"><rect width="1000" height="320" rx="14"/></clipPath><g clip-path="url(#c)">
 <rect width="1000" height="320" fill="#0E1B36"/>
 <circle cx="790" cy="135" r="92" fill="#D3381C"/>
+<path d="M560 270L745 120Q760 108 775 120Q790 110 805 122L990 270Z" fill="#2B4570"/><path d="M713 146L745 120Q760 108 775 120Q790 110 805 122L838 149L815 143L795 158L775 140L752 160L736 143Z" fill="#F3EBDD"/>
+<g fill="#D3381C" stroke="#0E1B36" stroke-width="1.5"><path d="M625 178Q690 190 755 178L752 193Q690 201 628 193Z"/><path d="M640 208H740V218H640Z"/><path d="M650 192H664L662 285H648ZM716 192H730L732 285H718Z"/></g>
+
 <text x="56" y="80" font-size="22" fill="#C9A24B" letter-spacing="4">ヤスワント・ラジャマニッカム</text>
 <text x="52" y="138" font-size="44" fill="#F3EBDD">Yaswanth Rajamanickam</text>
 <text x="56" y="180" font-size="19" fill="#F3EBDD">Full-stack and backend developer, B.Tech AI &amp; DS</text>
