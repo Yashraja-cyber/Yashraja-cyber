@@ -11,12 +11,29 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake.svg?color_snake=#D3381C&color_dots=#ebedf0,#fbd5dd,#f4a6b8,#e06c86,#b83b5e
             dist/snake-dark.svg?color_snake=#D3381C&color_dots=#161b22,#4a2634,#8a3f58,#c8667f,#f4b6c2
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=0E1B36&title_color=F4B6C2&text_color=F3EBDD&icon_color=D3381C&hide_border=true
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&bg_color=0E1B36&title_color=F4B6C2&text_color=F3EBDD&icon_color=D3381C&hide_border=true
+          path: dist/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&hide_border=true&background=0E1B36&ring=D3381C&fire=D3381C&currStreakNum=F3EBDD&sideNums=F3EBDD&currStreakLabel=F4B6C2&sideLabels=F4B6C2&dates=C9A24B
+          path: dist/streak.svg
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
