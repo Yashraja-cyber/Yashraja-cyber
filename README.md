@@ -20,24 +20,7 @@
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-### 見どころ　Highlights
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><h2>AWS</h2>Certified Cloud Practitioner</td>
-    <td align="center" width="25%"><h2>1</h2>Patent application (pending)</td>
-    <td align="center" width="25%"><h2>9,994</h2>Sales records analyzed with Spark</td>
-    <td align="center" width="25%"><h2>24 h</h2>HackerRank hackathon build</td>
-  </tr>
-</table>
-
 ### 自己紹介　About me
-
-<p align="center"><img src="assets/terminal.svg" width="760" alt="Terminal introduction: B.Tech AI and Data Science student aiming to grow as an engineer in Japan" /></p>
-
-> はじめまして。ヤスワントです。インドの大学でAIとデータサイエンスを勉強しています。よろしくお願いします。
-> Nice to meet you. I am Yaswanth, studying AI and Data Science in India.
-
 
 I am a **B.Tech Artificial Intelligence & Data Science** undergraduate (Class of 2027) at K. Ramakrishnan College of Engineering, focused on **full-stack web applications, backend APIs, cloud infrastructure, and automated QA**.
 
@@ -50,60 +33,15 @@ I am a **B.Tech Artificial Intelligence & Data Science** undergraduate (Class of
 
 ### 作品　Projects
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>Diabetic Retinopathy Digital Twin</h3>
-      <a href="https://github.com/Yashraja-cyber/dr-digital-twin"><img src="https://raw.githubusercontent.com/Yashraja-cyber/dr-digital-twin/main/docs/architecture_diagram.png" height="220" alt="Diabetic Retinopathy Digital Twin" /></a><br/>
-      <p>Progression simulator with 5 disease states across 1,000 runs.</p>
-      <a href="https://github.com/Yashraja-cyber/dr-digital-twin"><img src="https://img.shields.io/badge/コード_Code-0E1B36?style=for-the-badge&logo=github" alt="View code" /></a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h3>Big Data Sales Analytics</h3>
-      <a href="https://github.com/Yashraja-cyber/Big-Data-Sales-Analytics-Profit-Prediction"><img src="https://raw.githubusercontent.com/Yashraja-cyber/Big-Data-Sales-Analytics-Profit-Prediction/main/docs/charts/discount_vs_profit.png" height="220" alt="Big Data Sales Analytics" /></a><br/>
-      <p>Spark and Hadoop analysis of 9,994 orders. Chart: discount against profit.</p>
-      <a href="https://github.com/Yashraja-cyber/Big-Data-Sales-Analytics-Profit-Prediction"><img src="https://img.shields.io/badge/コード_Code-0E1B36?style=for-the-badge&logo=github" alt="View code" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>Blockchain E-Voting</h3>
-      
-      <p>React prototype with bearer-token admin access control.</p>
-      <a href="https://github.com/Yashraja-cyber/Blockchain-Based-E-Voting-Application"><img src="https://img.shields.io/badge/コード_Code-0E1B36?style=for-the-badge&logo=github" alt="View code" /></a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h3>CityQuery QA</h3>
-      
-      <p>Python and SQL data-quality tool running 6 integrity checks.</p>
-      <a href="https://github.com/Yashraja-cyber/CityQuery-QA"><img src="https://img.shields.io/badge/コード_Code-0E1B36?style=for-the-badge&logo=github" alt="View code" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>CashGuard</h3>
-      
-      <p>90-day cash-flow forecasting engine from a 24-hour hackathon.</p>
-      <a href="https://github.com/Yashraja-cyber/Cash-Guard"><img src="https://img.shields.io/badge/コード_Code-0E1B36?style=for-the-badge&logo=github" alt="View code" /></a>
-    </td>
-  </tr>
-</table>
-
+| Project | Stack | Highlights & Impact |
+| :--- | :--- | :--- |
+| [**Blockchain-Based E-Voting Application**](https://github.com/Yashraja-cyber/Blockchain-Based-E-Voting-Application) | `React` `JavaScript` `Axios` `REST APIs` | Full-stack e-voting prototype with bearer-token admin access control and automated scenario tests across API request flows. |
+| [**CityQuery QA**](https://github.com/Yashraja-cyber/CityQuery-QA) | `Python` `SQL` `SQLite` `Streamlit` | Data-quality web app & Linux CLI utility running **6 SQL integrity checks** with CSV audit exports and CI-friendly exit codes. |
+| [**Big-Data Sales Analytics & Profit Prediction**](https://github.com/Yashraja-cyber/Big-Data-Sales-Analytics-Profit-Prediction) | `PySpark` `Spark SQL` `Hadoop HDFS` `MLlib` | Analyzed **$2.3M in sales (9,994 records, 4 regions)** and built a linear regression baseline tested on 1,920 records. |
+| [**CashGuard — Buy or Wait?**](https://github.com/Yashraja-cyber/Cash-Guard) | `Python` | 90-day cash-flow forecasting engine built in a 24-hour HackerRank hackathon across **250 purchase requests (80% decision alignment)**. |
+| [**Diabetic Retinopathy Digital Twin**](https://github.com/Yashraja-cyber/dr-digital-twin) | `Python` | Clinical progression simulator modeling **5 disease states across 1,000 runs**, backed by automated smoke checks. |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
-
-### 流れ　How my Big Data pipeline works
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0E1B36','primaryTextColor':'#F3EBDD','primaryBorderColor':'#D3381C','lineColor':'#D3381C'}}}%%
-flowchart LR
-    A[Sales CSV] --> B[Hadoop HDFS]
-    B --> C[Apache Spark]
-    C --> D[Spark SQL: 5 queries]
-    C --> E[MLlib: profit prediction]
-    D --> F[Report and charts]
-    E --> F
-```
 
 ### 道具　Tech stack
 
